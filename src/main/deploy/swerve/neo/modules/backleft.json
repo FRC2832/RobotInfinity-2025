@@ -1,0 +1,26 @@
+{
+  "drive": {
+    "type": "sparkmax",
+    "id": 31,
+    "canbus": null
+  },
+  "angle": {
+    "type": "sparkmax",
+    "id": 32,
+    "canbus": null
+  },
+  "encoder": {
+    "type": "cancoder",
+    "id": 33,
+    "canbus": null
+  },
+  "inverted": {
+    "drive": true,
+    "angle": true
+  },
+  "absoluteEncoderOffset": 106.823,
+  "location": {
+    "front": -6.375,
+    "left": 6.375
+  }
+}
